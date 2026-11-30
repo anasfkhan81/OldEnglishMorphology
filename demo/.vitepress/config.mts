@@ -5,6 +5,7 @@ import { SparqlPlugin } from 'vitepress-plugin-sparql'
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   title: "Modelling Old English Strong Verbs in OntoLex-Lemon",
+  base: "/OldEnglishMorphology/",
   description: "A demo for the DH 2027 submission",
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
