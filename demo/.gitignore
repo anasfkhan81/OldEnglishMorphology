@@ -1,0 +1,8 @@
+.DS_Store
+
+# JavaScript
+node_modules/
+.vitepress/cache/
+
+# IDE settings
+.idea/
