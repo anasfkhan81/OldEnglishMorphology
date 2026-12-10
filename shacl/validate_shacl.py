@@ -3,7 +3,7 @@ from pyshacl import validate
 
 BASE = Path(__file__).resolve().parent
 
-data_file = BASE / "clark_hall_strong_verb_classes_chm_ontology.ttl"
+data_file = BASE.parent / "clark-hall-rdfa/rdf/chm_ontology.ttl"
 shapes_file = BASE / "clark_hall_shapes.ttl"
 
 conforms, report_graph, report_text = validate(

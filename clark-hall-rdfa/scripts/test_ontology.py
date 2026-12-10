@@ -1,14 +1,17 @@
+from pathlib import Path
 from rdflib import Graph
+
+ROOT = Path(__file__).resolve().parents[1]
 
 g = Graph()
 
 g.parse(
-    "data/clark_hall_strong_verb_classes_chm_ontology.ttl",
+    str(ROOT / "rdf/chm_ontology.ttl"),
     format="turtle"
 )
 
 g.parse(
-    "output/lacan.ttl",
+    str(ROOT / "output/lacan.ttl"),
     format="turtle"
 )
 

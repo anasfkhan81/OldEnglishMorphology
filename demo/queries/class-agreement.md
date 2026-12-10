@@ -5,7 +5,7 @@
 ```json params
 {
   "endpoints": [
-    "https://raw.githubusercontent.com/anasfkhan81/OldEnglishMorphology/refs/heads/main/clark-hall-rdfa/output/clark_hall_rdfa_v1.ttl",
+    "https://raw.githubusercontent.com/anasfkhan81/OldEnglishMorphology/refs/heads/main/clark-hall-rdfa/output/CH_rdf.ttl",
     "https://raw.githubusercontent.com/anasfkhan81/OldEnglishMorphology/refs/heads/main/clark-hall-rdfa/rdf/chm_ontology.ttl",
     "https://raw.githubusercontent.com/anasfkhan81/OldEnglishMorphology/refs/heads/main/clark-hall-rdfa/rdf/clark_hall_strong_verb_morphology_working_model.ttl",
     "https://raw.githubusercontent.com/anasfkhan81/OldEnglishMorphology/refs/heads/main/clark-hall-rdfa/rdf/oe_bibl.ttl",
